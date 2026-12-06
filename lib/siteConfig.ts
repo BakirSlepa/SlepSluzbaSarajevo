@@ -57,12 +57,12 @@ export const siteConfig = {
       "teretno-mali": {
         label: "Teretno vozilo 2,0 t – 3,5 t",
         ratePerKm: 3.5,
-        minPriceKm: 110,
+        minPriceKm: 80,
       },
       "teretno-veliki": {
         label: "Teretno vozilo 3,5 t – 5,5 t",
         ratePerKm: 4.0,
-        minPriceKm: 150,
+        minPriceKm: 130,
       },
     } as Record<VehicleId, VehiclePricing>,
 
